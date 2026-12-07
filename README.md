@@ -11,6 +11,20 @@ A **Dumb Ways to Die**–inspired To-Do app that nags you out loud with **Eleven
 | Apostolos Magklaras |
 | Nikos Kollaros |
 
+## Screenshots 
+
+### To do
+![To do](src/assets/Todo.png)
+
+### Warning Mode (≤10s / ≤40% left)
+![Warning](src/assets/Warning.png)
+
+### Panic Mode (≤5s left)
+![Panic](src/assets/Panic.png)
+
+### Crashout Mode 
+![Crashout](src/assets/Crashout.png)
+
 ## Features
 
 - **6 Voice Personalities (ElevenLabs TTS):** Pick who holds you accountable—each with a distinct voice, custom lineless Bean character, color palette, and escalating attitude.
